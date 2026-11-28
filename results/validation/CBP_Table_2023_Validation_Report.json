@@ -1,0 +1,26 @@
+{
+  "overall_status": "PASS",
+  "cross_language_status": "PASS",
+  "cross_language_result": "Python and R outputs are analytically equivalent.",
+  "dataset": "U.S. Census Bureau County Business Patterns 2023",
+  "scope": {
+    "NAICS2017": "00",
+    "LFO": "001",
+    "EMPSZES": "001",
+    "state_fips": [
+      "10",
+      "11",
+      "24",
+      "42",
+      "51"
+    ]
+  },
+  "source_units": {
+    "PAYQTR1": "$1,000",
+    "PAYANN": "$1,000"
+  },
+  "display_units": {
+    "PAYQTR1": "nominal $ billions",
+    "PAYANN": "nominal $ billions"
+  }
+}

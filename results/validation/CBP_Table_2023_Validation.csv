@@ -1,0 +1,9 @@
+check,status
+Five selected jurisdictions present,PASS
+ESTAB complete/nonnegative,PASS
+EMP complete/nonnegative,PASS
+PAYQTR1 complete/nonnegative,PASS
+PAYANN complete/nonnegative,PASS
+Source payroll units preserved in CSV,PASS
+HTML has caption and scoped headers,PASS
+No live API call in visualization script,PASS
