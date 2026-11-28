@@ -1,0 +1,7 @@
+{
+  "status": "PASS_WITH_R_VISUAL_CHECK_PENDING",
+  "template": "ACS S2701 slope diagram",
+  "nominal_dollars": true,
+  "inflation_adjusted": false,
+  "note": "Run SlopeDiagram.R in R/Colab and inspect the resulting R PNG before commit."
+}
