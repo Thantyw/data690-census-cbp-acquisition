@@ -1,0 +1,12 @@
+check,status
+Required file: data/cbp_2018_2023_annual_payroll_selected_states.csv,PASS
+Required file: visualization/SlopeDiagram.py,PASS
+Required file: visualization/SlopeDiagram.R,PASS
+Required file: SLOPEDIAGRAM.md,PASS
+Five expected geographies,PASS
+Approved 2018/2023 PAYANN values exact,PASS
+Payroll values nonnegative,PASS
+Python script executes and PNG exists,PASS
+R script executes and PNG exists,PASS
+Python/R analytical equivalence,PASS
+Nominal-dollar / inflation qualification documented,PASS

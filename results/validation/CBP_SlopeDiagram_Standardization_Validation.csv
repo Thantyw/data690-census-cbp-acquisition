@@ -1,0 +1,9 @@
+check,status
+Validated five-geography scope,PASS
+2018/2023 payroll values preserved,PASS
+Nominal-dollar note retained,PASS
+ACS geography color convention applied,PASS
+Legend-based labels applied,PASS
+Python replacement PNG generated,PASS
+R replacement script included,PASS
+R PNG requires regeneration/visual check,PENDING

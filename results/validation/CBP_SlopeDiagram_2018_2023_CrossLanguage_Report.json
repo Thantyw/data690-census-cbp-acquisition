@@ -1,0 +1,92 @@
+{
+  "project": "DATA 690 Census Bureau Capstone",
+  "example": "CBP 2018\u20132023 Annual Payroll Slope Diagram",
+  "dataset": "County Business Patterns (CBP)",
+  "years": [
+    2018,
+    2023
+  ],
+  "measure": "PAYANN",
+  "presentation_unit": "$ billions",
+  "dollar_basis": "nominal",
+  "inflation_adjusted": false,
+  "geography_fips": [
+    "10",
+    "11",
+    "24",
+    "42",
+    "51"
+  ],
+  "validation_method": "Python-R analytical equivalence; no pixel-level image comparison",
+  "python_execution": "PASS",
+  "r_execution": "PASS",
+  "overall_status": "PASS",
+  "generated_utc": "2026-11-26T19:10:45.214754+00:00",
+  "checks": [
+    {
+      "Check": "Stable input snapshot exists",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Python script exists",
+      "Status": "PASS"
+    },
+    {
+      "Check": "R script exists",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Ten state-year observations",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Five selected geographies",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Expected geography names",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Years = 2018 and 2023",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Two observations per geography",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Expected PAYANN values",
+      "Status": "PASS"
+    },
+    {
+      "Check": "No missing PAYANN",
+      "Status": "PASS"
+    },
+    {
+      "Check": "No negative PAYANN",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Nominal billions conversion correct",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Python execution",
+      "Status": "PASS"
+    },
+    {
+      "Check": "R execution",
+      "Status": "PASS"
+    },
+    {
+      "Check": "Python PNG created",
+      "Status": "PASS"
+    },
+    {
+      "Check": "R PNG created",
+      "Status": "PASS"
+    }
+  ],
+  "interpretation_note": "Annual payroll values and changes are nominal and are not adjusted for inflation."
+}

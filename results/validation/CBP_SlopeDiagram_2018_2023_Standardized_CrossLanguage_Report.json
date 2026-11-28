@@ -1,0 +1,66 @@
+{
+  "overall_status": "PASS",
+  "dataset": "U.S. Census Bureau County Business Patterns (CBP)",
+  "years": [
+    2018,
+    2023
+  ],
+  "measure": "PAYANN",
+  "presentation_unit": "billions of nominal dollars",
+  "inflation_adjusted": false,
+  "geographies": [
+    "Delaware",
+    "District of Columbia",
+    "Maryland",
+    "Pennsylvania",
+    "Virginia"
+  ],
+  "validation_method": "analytical equivalence; no pixel-level image comparison",
+  "visual_inspection_required": true,
+  "checks": [
+    {
+      "check": "Required file: data/cbp_2018_2023_annual_payroll_selected_states.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "Required file: visualization/SlopeDiagram.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Required file: visualization/SlopeDiagram.R",
+      "status": "PASS"
+    },
+    {
+      "check": "Required file: SLOPEDIAGRAM.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Five expected geographies",
+      "status": "PASS"
+    },
+    {
+      "check": "Approved 2018/2023 PAYANN values exact",
+      "status": "PASS"
+    },
+    {
+      "check": "Payroll values nonnegative",
+      "status": "PASS"
+    },
+    {
+      "check": "Python script executes and PNG exists",
+      "status": "PASS"
+    },
+    {
+      "check": "R script executes and PNG exists",
+      "status": "PASS"
+    },
+    {
+      "check": "Python/R analytical equivalence",
+      "status": "PASS"
+    },
+    {
+      "check": "Nominal-dollar / inflation qualification documented",
+      "status": "PASS"
+    }
+  ]
+}
